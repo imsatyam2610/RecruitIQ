@@ -1,0 +1,3 @@
+timestamp,email,name,company,status,delivery_status,sent_time,subject,fingerprint,smtp_attempts,failure_reason
+2026-12-19T18:56:26,anuj@acilnet.com,Anuj,Ahluwalia Contracts India Ltd,sent,sent,2026-12-19T18:56:26,Application for internship/full-time opportunities at Ahluwalia Contracts India Ltd,d0d578d19995f51ad7d8a4afeee37eeae1ad4864752acb580adadbab1f96639a,1,
+2026-12-19T18:58:01,pranitha.saravanakumar@awavesemi.com,Pranitha Saravanakumar,Alphawave Semi India,sent,sent,2026-12-19T18:58:01,Interested in software/AI opportunities at Alphawave Semi India,a5e02aafc4999c73bf3b9154f8c2e7024cb73793f3feac792d555f75e9845bf6,1,
